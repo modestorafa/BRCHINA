@@ -1,0 +1,15 @@
+{
+  "_esquema": {
+    "id": "slug-unico",
+    "nome": "Nome do evento",
+    "pais_regiao": "China | Taiwan | Macau | Hong Kong",
+    "cidade": "",
+    "data_inicio": "YYYY-MM-DD",
+    "data_fim": "YYYY-MM-DD",
+    "tipo": "feira | feira de negócios | missão comercial | exposição",
+    "setor": "",
+    "url": "",
+    "fonte": "onde a data foi confirmada"
+  },
+  "eventos": []
+}
