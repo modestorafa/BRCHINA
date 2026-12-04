@@ -11,5 +11,18 @@
     "url": "",
     "fonte": "onde a data foi confirmada"
   },
-  "eventos": []
+  "eventos": [
+    {
+      "id": "canton-fair-f1-2027",
+      "nome": "Canton Fair 广交会 — Fase 1 (141ª sessão, primavera)",
+      "pais_regiao": "China",
+      "cidade": "Guangzhou 广州",
+      "data_inicio": "2027-04-15",
+      "data_fim": "2027-04-19",
+      "tipo": "feira",
+      "setor": "eletrônicos e eletrodomésticos, manufatura, veículos, indústria leve e elétrica, ferragens",
+      "url": "https://www.cantonfair.org.cn",
+      "fonte": "cantonfair.org.cn, página 'Exhibition Date' (confirmado em 4/12/2026)"
+    }
+  ]
 }
