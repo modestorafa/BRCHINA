@@ -35,6 +35,18 @@
       "setor": "brinquedos, enxoval e maternidade, moda e calçados, têxtil-lar, papelaria e escritório, saúde e lazer, cuidados pessoais, alimentação",
       "url": "https://www.cantonfair.org.cn",
       "fonte": "cantonfair.net ('Welcome to Canton Fair 2027 Spring') e goeastbound.com citando o China Foreign Trade Centre (nov 2026); confirmado em 5/12/2026"
+    },
+    {
+      "id": "dg-taiwan-2027",
+      "nome": "DG Taiwan 文博會 (Designed Giftionery Taiwan, ex-Giftionery Taipei)",
+      "pais_regiao": "Taiwan",
+      "cidade": "Taipei 台北",
+      "data_inicio": "2027-04-15",
+      "data_fim": "2027-04-18",
+      "tipo": "feira",
+      "setor": "design, presentes criativos, papelaria, moda e acessórios, IP e licenciamento, estilo de vida, casa, eletrônicos de consumo",
+      "url": "https://www.dgtaiwan.com",
+      "fonte": "dgtaiwan.com, página 'About DG' do organizador TAITRA (atualizada 2/9/2026); confirmado em 6/12/2026 — corrige as datas 23-26/4 que estavam no protótipo"
     }
   ]
 }
