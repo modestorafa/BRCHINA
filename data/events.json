@@ -47,6 +47,18 @@
       "setor": "design, presentes criativos, papelaria, moda e acessórios, IP e licenciamento, estilo de vida, casa, eletrônicos de consumo",
       "url": "https://www.dgtaiwan.com",
       "fonte": "dgtaiwan.com, página 'About DG' do organizador TAITRA (atualizada 2/9/2026); confirmado em 6/12/2026 — corrige as datas 23-26/4 que estavam no protótipo"
+    },
+    {
+      "id": "hk-book-fair-2027",
+      "nome": "Hong Kong Book Fair 香港書展 (37ª edição)",
+      "pais_regiao": "Hong Kong",
+      "cidade": "Hong Kong 香港",
+      "data_inicio": "2027-07-14",
+      "data_fim": "2027-07-20",
+      "tipo": "feira",
+      "setor": "livros, editoração, papéis e papelaria, produtos educacionais e multimídia",
+      "url": "https://www.hktdc.com/event/hkbookfair/en",
+      "fonte": "hktdc.com, página 'Fair at a Glance' (organizador HKTDC); confirmado em 8/12/2026"
     }
   ]
 }
