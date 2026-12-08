@@ -59,6 +59,72 @@
       "setor": "livros, editoração, papéis e papelaria, produtos educacionais e multimídia",
       "url": "https://www.hktdc.com/event/hkbookfair/en",
       "fonte": "hktdc.com, página 'Fair at a Glance' (organizador HKTDC); confirmado em 8/12/2026"
+    },
+    {
+      "id": "canton-fair-f2-2027",
+      "nome": "Canton Fair 广交会 — Fase 2 'Quality Home Life' (141ª sessão, primavera)",
+      "pais_regiao": "China",
+      "cidade": "Guangzhou 广州",
+      "data_inicio": "2027-04-23",
+      "data_fim": "2027-04-27",
+      "tipo": "feira",
+      "setor": "DECORAÇÃO E CASA: cerâmica e utilidades domésticas, louças e mesa, vidro e artesanato, decoração de interiores, presentes, relógios, móveis, materiais de construção e revestimentos",
+      "url": "https://www.cantonfair.org.cn",
+      "fonte": "cantonfair.org.cn, página 'Exhibition Date' (liberada 4/11/2026, cita Fase 2: 23-27/4/2027); corroborado por saigale.com e sinobusinesspartner.com; confirmado em 8/12/2026"
+    },
+    {
+      "id": "intertextile-shanghai-spring-2027",
+      "nome": "Intertextile Shanghai Apparel Fabrics — Spring Edition",
+      "pais_regiao": "China",
+      "cidade": "Shanghai 上海",
+      "data_inicio": "2027-03-10",
+      "data_fim": "2027-03-12",
+      "tipo": "feira",
+      "setor": "ROUPAS E TECIDOS: tecidos para vestuário e acessórios, fibras, malhas, denim, seda, lã; zonas de tecidos funcionais e de sustentabilidade/eco",
+      "url": "https://intertextile-shanghai-apparel-fabrics-spring.hk.messefrankfurt.com/shanghai/en.html",
+      "fonte": "site oficial da Messe Frankfurt (spring.hk.messefrankfurt.com, 10-12/3/2027, NECC Xangai); confirmado em 8/12/2026"
+    },
+    {
+      "id": "chic-2027-spring",
+      "nome": "CHIC 中国国际服装服饰博览会 (China International Fashion Fair, edição primavera)",
+      "pais_regiao": "China",
+      "cidade": "Shanghai 上海",
+      "data_inicio": "2027-03-10",
+      "data_fim": "2027-03-12",
+      "tipo": "feira",
+      "setor": "ROUPAS E MODA: cadeia completa da moda, vestuário, marcas e etiquetas, design",
+      "url": "https://www.china-tradefair.com/en/tradeshow/chic-china-international-fashion-fair",
+      "fonte": "china-tradefair.com e expolume.com (10-12/3/2027, NECC Xangai); 8/12/2026 — PENDENTE confirmação no site do organizador (CCPIT TEX)",
+      "_pendente_organizador": true
+    },
+    {
+      "id": "ciff-guangzhou-2027-fase1",
+      "nome": "CIFF 中国家博会 (Guangzhou) — Fase 1: casa, decoração e exteriores",
+      "pais_regiao": "China",
+      "cidade": "Guangzhou 广州",
+      "data_inicio": "2027-03-18",
+      "data_fim": "2027-03-21",
+      "tipo": "feira",
+      "setor": "DECORAÇÃO E CASA: móveis, decoração e têxtil-lar, exteriores e lazer; fase 2 (escritório e insumos/CIFM-interzum) roda 28-31/3/2027 no mesmo local",
+      "url": "https://registeren.ciff-gz.com",
+      "fonte": "ciff-gz.com e registeren.ciff-gz.com (sites oficiais CIFF, 18-21/3 e 28-31/3/2027); confirmado em 8/12/2026"
+    },
+    {
+      "id": "cinte-techtextil-2027",
+      "nome": "Cinte Techtextil China (têxteis técnicos e não tecidos)",
+      "pais_regiao": "China",
+      "cidade": "Shanghai 上海",
+      "data_inicio": "2027-08-31",
+      "data_fim": "2027-09-02",
+      "tipo": "feira",
+      "setor": "INOVAÇÃO: têxteis técnicos e não tecidos, 12 áreas de aplicação (mobilidade, saúde, proteção, indústria); tecidos tecnológicos e funcionais",
+      "url": "https://cinte-techtextil-china.hk.messefrankfurt.com/shanghai/en.html",
+      "fonte": "site oficial da Messe Frankfurt (31/8-2/9/2027, SNIEC Xangai) e Technical Textiles Today (25/11/2026); confirmado em 8/12/2026"
     }
+  ],
+  "_fora_do_data_esperando_datas": [
+    "Yiwu International Commodities Fair 32ª (out/2027): organizador ainda não publicou as datas exatas — mesma regra da MIF",
+    "Intertextile Shanghai Autumn 2027 (ago/set): edição de outono sem datas oficiais 2027",
+    "MIF Macau: aguardando anúncio do IPIM"
   ]
 }
