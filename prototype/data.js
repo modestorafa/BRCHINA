@@ -90,3 +90,20 @@ const ARTIGO = {
  "cinte-techtextil":{tit:{pt:"Cinte Techtextil: o tecido que não aparece na vitrine",en:"Cinte Techtextil: the fabric that never reaches the shop window",zh:"Cinte Techtextil：不上橱窗的面料"},
   corpo:{pt:"Filtro industrial, tecido médico, reforço automotivo: o Cinte reúne os têxteis que ninguém vê e toda indústria compra. Para o brasileiro de nichos técnicos, é a feira com menos concorrência de olheiro.",en:"Industrial filter, medical textile, automotive reinforcement: Cinte gathers the textiles nobody sees and every industry buys. For Brazilian niche players, it is the fair with the least tire-kicker competition.",zh:"工业过滤、医用纺织品、汽车增强材料：Cinte汇集了人们看不见而各行业都采购的纺织品。对巴西细分市场玩家来说，这是看客竞争最少的展会。"}}
 };
+
+// Integração com as reportagens: substitui renderNews para exibir as reportagens reais
+// dos markdowns (content/noticias/index.json) em português; sem rede, usa os dados embutidos.
+window.addEventListener("DOMContentLoaded",function(){
+ if(typeof renderNews!=="function"||typeof EV==="undefined")return;
+ renderNews=function(){
+  var box=document.getElementById("listaNews"); if(!box)return; box.innerHTML="";
+  EV.forEach(function(e){var x=EXTRA[e.id]||{}; var a=ARTIGO[e.id]||{}; var m=(window.MD&&L==="pt")?window.MD[e.id]:null;
+   var c=document.createElement("div"); c.className="noticia";
+   var tit=m?m.titulo:a.tit[L];
+   var lead=m?m.resumo:(x.desc?x.desc[L]:"");
+   var art=(m?m.corpo_html:(a.corpo?a.corpo[L]:""))+(m?'<div style="font-size:12px;opacity:.75;margin-top:10px">Fontes: '+m.fontes+'</div>':"");
+   c.innerHTML='<div class="n-topo"><span class="n-dot '+e.cls+'"></span>'+e.pais+' · '+t("newsDate")+'</div><h3>'+tit+'</h3><p class="n-lead">'+lead+'</p><div class="n-bts"><button onclick="this.closest(\'.noticia\').classList.toggle(\'aberto\')">'+t("lerMais")+'</button><a href="'+e.url+'" target="_blank" rel="noopener">'+t("irEvento")+'</a><a href="#calendario">'+t("verCal")+'</a></div><div class="n-artigo">'+art+'</div>';
+   box.appendChild(c);});
+ };
+ try{fetch("https://raw.githubusercontent.com/modestorafa/BRCHINA/main/content/noticias/index.json",{cache:"no-store"}).then(function(r){return r.ok?r.json():null;}).then(function(j){if(j&&j.reportagens&&j.reportagens.length){window.MD={};j.reportagens.forEach(function(n){window.MD[n.ev]=n;});renderNews();}}).catch(function(){});}catch(e){}
+});
