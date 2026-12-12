@@ -13,7 +13,11 @@ Site open source de cooperação Brasil-China via comércio exterior e expediç�
 ## Notícias e newsletter (spec v4, dez 2026)
 
 - Reportagem própria sobre cada evento ANTES de redirecionar ao site do evento: o detalhe do calendário traz o texto, embutido quando a fonte permite, com fallback ao site oficial (muitas feiras bloqueiam iframe).
-- As reportagens alimentam uma aba de notícias no site.
+- As reportagens alimentam uma aba de notícias no site. Em produção de conteúdo elas vivem como markdown em
+  `content/noticias/*.md` (front-matter: titulo, evento, local, datas, fontes) e o `tools/build_noticias.py`
+  as compila em `content/noticias/index.json`. No protótipo, a aba busca o index.json (raw do GitHub, sem cache)
+  e, em português, exibe título, resumo e corpo com a linha de fontes; sem rede ou em EN/中文, cai nas reportagens
+  embutidas em `prototype/data.js` (EXTRA/ARTIGO).
 - Newsletter por e-mail, com inscrição no site, e site atualizado diariamente. Cobertura: China, Taiwan, Macau, Hong Kong e Brasil — Salvador, São Paulo, Recife, Brasília e Minas Gerais (onde há Institutos Confúcio, embaixadas, câmaras de comércio e concentrações de chineses, ex. Camaçari).
 - A cada 6 e-mails, 1 menciona as expedições, com a chamada: "quer ir mas a barreira linguistica te assusta? se junte à expedição e seja acompanhado por tradutores chinesas e brasileiras".
 
@@ -29,7 +33,8 @@ Infra da newsletter (formulário + base + autoresposta + envio) planejada na pil
 
 - `data/` — calendário e dados estruturados (esquema em data/README.md)
 - `prototype/` — protótipo navegável do site (atual: v5, aba de notícias incluída, Megaport removido)
-- `content/` — guias de comex e textos
+- `content/` — guias de comex e textos; `content/noticias/*.md` guarda as reportagens por evento
+- `tools/` — ferramentas de build de conteúdo (build_noticias.py compila as reportagens em index.json)
 - `expedicoes/` — páginas das expedições anuais à Feira do Cantão e da contratação de expedições privadas
 
 ## Licença
