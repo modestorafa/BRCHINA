@@ -14,7 +14,7 @@ Site open source de cooperação Brasil-China via comércio exterior e expediç�
 
 - Reportagem própria sobre cada evento ANTES de redirecionar ao site do evento: o detalhe do calendário traz o texto, embutido quando a fonte permite, com fallback ao site oficial (muitas feiras bloqueiam iframe).
 - As reportagens alimentam uma aba de notícias no site. Em produção de conteúdo elas vivem como markdown em
-  `content/noticias/*.md` (front-matter: titulo, evento, local, datas, fontes) e o `tools/build_noticias.py`
+  `content/noticias/*.md` (front-matter: titulo, evento, local, datas, fontes; `idioma: en-US` para versões em inglês) e o `tools/build_noticias.py`
   as compila em `content/noticias/index.json`. No protótipo, a aba busca o index.json (raw do GitHub, sem cache)
   e, em português, exibe título, resumo e corpo com a linha de fontes; sem rede ou em EN/中文, cai nas reportagens
   embutidas em `prototype/data.js` (EXTRA/ARTIGO).
