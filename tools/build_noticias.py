@@ -53,6 +53,7 @@ def main():
             "local": meta.get("local", ""),
             "datas": meta.get("datas", ""),
             "fontes": meta.get("fontes", ""),
+            "lang": {"pt-BR": "pt", "en-US": "en", "zh-CN": "zh"}.get(meta.get("idioma", "pt-BR"), "pt"),
             "resumo": paras[0] if paras else "",
             "corpo_html": "<br><br>".join(paras),
         })
