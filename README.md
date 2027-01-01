@@ -18,6 +18,9 @@ Site open source de cooperação Brasil-China via comércio exterior e expediç�
   as compila em `content/noticias/index.json`. No protótipo, a aba busca o index.json (raw do GitHub, sem cache)
   e, em português, exibe título, resumo e corpo com a linha de fontes; sem rede ou em EN/中文, cai nas reportagens
   embutidas em `prototype/data.js` (EXTRA/ARTIGO).
+- O `index.json` é regenerado automaticamente no GitHub: o workflow `.github/workflows/atualiza-index.yml`
+  roda o `tools/build_noticias.py` a cada push que muda reportagens ou o build, e comita o index atualizado
+  (autor github-actions[bot]). Localmente, o comando continua sendo `python3 tools/build_noticias.py`.
 - Newsletter por e-mail, com inscrição no site, e site atualizado diariamente. Cobertura: China, Taiwan, Macau, Hong Kong e Brasil — Salvador, São Paulo, Recife, Brasília e Minas Gerais (onde há Institutos Confúcio, embaixadas, câmaras de comércio e concentrações de chineses, ex. Camaçari).
 - A cada 6 e-mails, 1 menciona as expedições, com a chamada: "quer ir mas a barreira linguistica te assusta? se junte à expedição e seja acompanhado por tradutores chinesas e brasileiras".
 
@@ -35,6 +38,7 @@ Infra da newsletter (formulário + base + autoresposta + envio) planejada na pil
 - `prototype/` — protótipo navegável do site (atual: v5, aba de notícias incluída, Megaport removido)
 - `content/` — guias de comex e textos; `content/noticias/*.md` guarda as reportagens por evento
 - `tools/` — ferramentas de build de conteúdo (build_noticias.py compila as reportagens em index.json)
+- `.github/` — CI: workflow que regenera o index.json das notícias a cada push
 - `expedicoes/` — páginas das expedições anuais à Feira do Cantão e da contratação de expedições privadas
 
 ## Licença
